@@ -1,3 +1,1 @@
-Welcome to the LearnWebhookTest wiki!
-
-Some text for the LearnWebhookTest
+Testing Webhook
